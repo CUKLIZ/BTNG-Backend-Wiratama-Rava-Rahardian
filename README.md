@@ -1,6 +1,6 @@
 # BTNG Backend - Showroom Mobil & Test Drive RESTful API
 
-Tugas Akhir Pelatihan Backend BTNG (Bina Talenta Nusantara Gemilang) menggunakan **Laravel 12**, **MySQL**, dan dokumentasi API interaktif dengan **Scramble**.
+Tugas Akhir Pelatihan Backend BTNG  menggunakan **Laravel 12**, **MySQL**, dan dokumentasi API interaktif dengan **Scramble**.
 
 ---
 
